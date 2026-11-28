@@ -67,7 +67,7 @@ Each change is credited to the law that made it (`Loi constitutionnelle n° 2-20
 
 ## What it does not show
 
-- **Much other law.** The SGG site (sgg.cg), which carries the Journal officiel, is no longer used: its legal notice forbids any reproduction without prior express authorisation. The Code de procédure pénale, the Code de la famille and the Code du travail have no text here yet (no copy with a text layer outside sgg.cg); scans without a text layer are not transcribed.
+- **Much other law.** The SGG site (sgg.cg), which carries the Journal officiel, is no longer used: its legal notice forbids any reproduction without prior express authorisation. The Code de procédure pénale (Loi n° 1-63, `codes/code-de-procedure-penale/`) and the Code de procédure civile, commerciale, administrative et financière (Loi n° 51-83) are here from secondary copies (LAGA, pravo.hse.ru), without later amendments; the Code de la famille and the Code civil have no text here yet (no copy with a text layer outside sgg.cg); scans without a text layer are not transcribed.
 - **Consolidated versions.** The Republic of the Congo publishes no official dated consolidations, so a version exists here only where a law in the Journal officiel changed the text.
 - **How a provision applies**: commencement conditions, compliance periods and transitional rules are not encoded; the text shown on a day may not be the whole law that applied.
 - **Headings.** Title, sub-title and chapter headings are not in the files; each file is the preamble or one article.
