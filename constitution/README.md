@@ -251,3 +251,5 @@ Constitution · 2 versions, from 2015-11-06 (latest in force: 2022-01-10) · <ht
 | Article 245 | [art-245.md](art-245.md) | 0 |  |
 | Article 246 | [art-246.md](art-246.md) | 0 |  |
 | Préambule | [preambule.md](preambule.md) | 0 |  |
+
+- [notes.json](notes.json): the UN human-rights instruments the Republic of the Congo has ratified (Preamble: "tous les textes ... dûment ratifiés, relatifs aux droits humains"), from the OHCHR ratification status page; written by tools/constitution/notes.py. The texts the Preamble names are in international/.
